@@ -1,0 +1,23 @@
+[project]
+name = "pandora-to-spotify"
+version = "0.1.0"
+description = "Transfer thumbed-up Pandora songs to Spotify playlists"
+requires-python = ">=3.10"
+dependencies = [
+    "playwright>=1.40",
+    "spotipy>=2.23",
+    "thefuzz[speedup]>=0.20",
+    "rich>=13.0",
+    "click>=8.1",
+    "python-dotenv>=1.0",
+]
+
+[project.scripts]
+p2s = "pandora_to_spotify.main:cli"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
